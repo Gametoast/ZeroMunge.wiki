@@ -1,5 +1,10 @@
 This document will guide you through the basics of using Zero Munge.
 
+- [Preamble](#preamble-understanding-the-munge-process)
+- [How to use it](#alright-so-how-do-i-use-it)
+- [Quickly adding typical munge.bat scripts to the File List](#quickly-adding-typical-mungebat-scripts-to-the-file-list)
+- [Further notes](#further-notes)
+
 ## Preamble: Understanding the munge process
 
 The first thing you need to understand is that VisualMunge does not munge things, it executes batch scripts that execute the necessary logic to turn raw assets into LVL files. The flow of how it works is this: 
