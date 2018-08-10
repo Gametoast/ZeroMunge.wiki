@@ -1,4 +1,4 @@
-This document will guide you through the basics of using Zero Munge.
+This page will guide you through the basics of using Zero Munge.
 
 - [Preamble](#preamble-understanding-the-munge-process)
 - [How to use it](#alright-so-how-do-i-use-it)
