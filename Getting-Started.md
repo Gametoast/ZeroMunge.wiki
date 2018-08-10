@@ -1,5 +1,3 @@
-# Getting started with Zero Munge
-
 This document will guide you through the basics of using Zero Munge.
 
 ## Preamble: Understanding the munge process
