@@ -2,7 +2,7 @@ This page will guide you through the basics of using Zero Munge.
 
 - [Preamble](#preamble-understanding-the-munge-process)
 - [How to use it](#alright-so-how-do-i-use-it)
-- [Adding munge scripts to the File List](#adding-typical-munge-scripts-to-the-file-list)
+- [Adding munge scripts to the File List](#adding-munge-scripts-to-the-file-list)
 - [Further notes](#further-notes)
 
 ## Preamble: Understanding the munge process
